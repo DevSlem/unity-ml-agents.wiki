@@ -2,7 +2,7 @@
 
 It's an environment that introduced in Unity ML-Agents Toolkit Documentation - [Making a New Learning Environment](https://github.com/Unity-Technologies/ml-agents/blob/release_19_docs/docs/Learning-Environment-Create-New.md) section.
 
-<img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/rollerball.webp" width="40%">
+<img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/rollerball.webp" width="60%">
 
 ## Observation
 
