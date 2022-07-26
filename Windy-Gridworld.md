@@ -17,9 +17,9 @@ Arrows on the grid indicate the strength of a "wind", which is:
 
 Observation space size: 2
 
-| Observation | Type |
-| :---: | :---: |
-| Agent Position | 2D Integer Vector |
+| Observation | Type | Min | Max |
+| :---: | :---: | :---: | :---: |
+| Agent Position | 2D Integer Vector | [0, 0] | [9, 6] |
 
 ### Action
 
