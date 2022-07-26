@@ -4,7 +4,9 @@ It's an environment that introduced in Unity ML-Agents Toolkit Documentation - [
 
 <img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/rollerball.webp" width="60%">
 
-## Observation
+## Environment
+
+### Observation
 
 Observation space size: 8
 
@@ -14,7 +16,7 @@ Observation space size: 8
 | Ball Position | 3D Vector |
 | Ball Velocity | x, z |
 
-## Action
+### Action
 
 Action type: Continuos  
 Action space size: 2  
@@ -24,11 +26,11 @@ Action space size: 2
 | 0 | force to x direction |
 | 1 | force to z direction |
 
-## Reward
+### Reward
 
-* Reaching the target (distance between the agent and the target is less equal than 1.42): 1
+* Reaching the target: 1
 
-## Episode Termination
+### Episode Termination
 
 * Reaching the target (distance between the agent and the target is less equal than 1.42)
 * Felling off platform
