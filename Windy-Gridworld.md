@@ -54,7 +54,7 @@ If you want to train with python low level api, you can use one side channel in 
 
 #### Properties
 
-* `fixedupdate_per_step_when_training` - control the time step speed. the higher value is, the slower speed is. minimum value is 1
+* `fixedupdate_per_step_when_training` - control the time step speed. the higher value is, the slower speed is. minimum value is 1.
 
 #### Sample code
 
