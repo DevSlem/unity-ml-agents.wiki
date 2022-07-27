@@ -30,7 +30,7 @@ Action space size: 2
 
 * Reaching the target: 1
 
-### Episode Termination
+### Episode termination
 
 * Reaching the target (distance between the agent and the target is less equal than 1.42)
 * Felling off platform
