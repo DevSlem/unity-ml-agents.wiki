@@ -42,6 +42,28 @@ Action space size: 4
 
 x=0, y=3
 
-### Episode Termination
+### Episode termination
 
 * Reaching the goal (x=7, y=3)
+
+## Side channel
+
+If you want to train with python low level api, you can use one side channel in which you can change some properties.
+
+### FloatPropertiesChannel
+
+#### Properties
+
+* `fixedupdate_per_step_when_training` - control time step speed. the higher value is, the slower speed is. minimum value is 1
+
+#### Sample code
+
+```python
+from mlagents_envs.environment import UnityEnvironment
+from mlagents_envs.side_channel.float_properties_channel import FloatPropertiesChannel
+
+channel = FloatPropertiesChannel()
+env = UnityEnvironment(file_name="Windy Gridworld", side_channels=[channel])
+
+channel.set_property("fixedupdate_per_step_when_training", 20)
+```
