@@ -48,7 +48,7 @@ x=0, y=3
 
 ## Side channel
 
-If you want to train with python low level api, you can use one side channel in which you can change some properties.
+If you want to train with python low level api, you can use a side channel in which you can change some properties.
 
 ### FloatPropertiesChannel
 
