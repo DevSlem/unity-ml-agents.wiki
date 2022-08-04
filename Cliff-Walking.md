@@ -4,7 +4,7 @@ It's a standard gridworld environment which is indroduced by *Reinforcement Lear
 
 <img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/cliffwalking.webp" width="60%">
 
-The gray area indicates "cliff". If the agent steps into the region, then the agent get penalty.
+The gray area indicates "cliff". If the agent steps into the region, then the agent get some penalties. It sends the agent instantly back to the start (not episode termination) and give it a too bad reward.
 
 ## Environment
 
