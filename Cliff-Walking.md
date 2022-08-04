@@ -1,6 +1,6 @@
 ## Description
 
-It's a standard gridworld environment which is indroduced by *Reinforcement Learning: An Introduction; 2nd Edition. Sec. 6.5; Example 6.6: Cliff Walking*. This environment is suitable for tabular methods (e.g., tabular Q-learning), not DRLs.
+It's a standard gridworld environment which is indroduced by *Reinforcement Learning: An Introduction; 2nd Edition. Sec. 6.5; Example 6.6: Cliff Walking*. **This environment is suitable for tabular methods** (e.g., tabular Q-learning), not DRLs.
 
 <img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/cliffwalking.webp" width="60%">
 
