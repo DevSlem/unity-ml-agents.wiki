@@ -1,6 +1,6 @@
 ## Description
 
-It's a standard gridworld environment which is indroduced by *Reinforcement Learning: An Introduction; 2nd Edition. Sec. 6.4; Example 6.5: Windy Gridworld*. There is a crosswind running upward through the middle of the grid. In the middle region the resultant next states, after you take an action, are shifted upward by a “wind,” the strength of which varies from column to column.
+It's a standard gridworld environment which is indroduced by *Reinforcement Learning: An Introduction; 2nd Edition. Sec. 6.4; Example 6.5: Windy Gridworld*. **This environment is suitable for tabular methods** (e.g., tabular Q-learning), not DRLs. There is a crosswind running upward through the middle of the grid. In the middle region the resultant next states, after you take an action, are shifted upward by a “wind,” the strength of which varies from column to column.
 
 <img src="https://raw.githubusercontent.com/DevSlem/unity-ml-agents/main/Images/windygridworld.webp" width="60%">
 
@@ -28,15 +28,15 @@ Action space size: 4
 
 | Num | Action |
 | :---: | :---: |
-| 0 | move to up (0, 1)|
-| 1 | move to right (1, 0) |
-| 2 | move to down (0, -1) |
-| 3 | move to left (-1, 0) |
+| 0 | move to up [0, 1]|
+| 1 | move to right [1, 0] |
+| 2 | move to down [0, -1] |
+| 3 | move to left [-1, 0] |
 
 ### Reward
 
-* Reaching the goal: 1
-* Not reaching the goal: -1 for each time step
+* -1 for each time step
+* Reaching the goal: 0 only
 
 ### Starting state
 
